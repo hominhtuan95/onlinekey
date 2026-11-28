@@ -1,0 +1,1 @@
+Giai nen ZIP. Dua tat ca file va thu muc .github len thu muc goc repository GitHub. Vao Actions > Build Music EXE > Run workflow. Sau khi thanh cong, tai artifact Music-Windows-x64, giai nen va chay Music.exe. Giu cac anh PNG cung thu muc EXE.
